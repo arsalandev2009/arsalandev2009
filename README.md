@@ -1,39 +1,62 @@
-# Hi 👋, I'm Muhammad Arsalan
+# 👋 Hi, I'm Muhammad Arsalan
 
 ### 💻 Web Developer | React Developer
 
-I'm a passionate developer focused on building modern, responsive,
-and user-friendly web applications.
+I’m passionate about building **modern, responsive and user-friendly web applications**.
+Currently focused on learning and improving my skills in **Modern Web Development**.
 
-## 👨‍💻 About Me
+---
 
-- 🌱 Currently learning **Modern Web Development**
-- 💻 Interested in **React & Frontend Development**
-- 🚀 Always learning and improving my development skills
-- 📫 Reach me at **arsalan252009@gmail.com**
+## 🚀 About Me
 
-## 🚀 My Projects
+* 🌱 Currently learning **Modern Web Development**
+* ⚛️ Working with **React & JavaScript**
+* 🗄️ Learning backend integration with **Supabase**
+* 🎯 Interested in building real-world web applications
+* 📫 Email: **[arsalan252009@gmail.com](mailto:arsalan252009@gmail.com)**
 
-### 🥗 Diet Plan
+---
 
-A modern diet planning web application designed to help users
-manage their diet and meal plans.
-
-**Tech:** React • JavaScript • Supabase
-
-### 🏥 Hospital Management System
-
-A web-based hospital management system with role-based access
-and different dashboards for hospital staff.
-
-**Tech:** React • JavaScript • Supabase
-
-## 🛠️ Technologies
+## 🛠️ Technologies & Tools
 
 <p>
   <img src="https://skillicons.dev/icons?i=html,css,js,react,bootstrap,supabase,git,github" />
 </p>
 
-## 📫 Connect With Me
+---
 
-📧 **Email:** arsalan252009@gmail.com
+## 🚀 Featured Projects
+
+### 🥗 Diet Plan
+
+A modern web application focused on creating and managing personalized diet plans.
+
+**Built with:** React • JavaScript • Supabase
+
+---
+
+### 🏥 Hospital Management System
+
+A web-based hospital management system designed to manage hospital operations, users, and records through different roles and dashboards.
+
+**Built with:** React • JavaScript • Supabase
+
+---
+
+## 📌 More Projects
+
+* 🛒 **The Pink Shop** — E-commerce web application
+* 📦 **The Pink Shop Stock Management** — Stock management system
+* 🔐 **Readymade Auth System** — Authentication system
+
+---
+
+## 📫 Let's Connect
+
+📧 **Email:** [arsalan252009@gmail.com](mailto:arsalan252009@gmail.com)
+
+---
+
+### ⭐ Thanks for visiting my profile!
+
+Feel free to explore my repositories and projects.
