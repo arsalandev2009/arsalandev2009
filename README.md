@@ -1,33 +1,39 @@
-# Hi 👋, I'm Shayan
+# Hi 👋, I'm Muhammad Arsalan
 
-### 💻 Frontend Developer | React Developer
+### 💻 Web Developer | React Developer
 
-I build modern and responsive web applications using React,
-JavaScript, Supabase and more.
+I'm a passionate developer focused on building modern, responsive,
+and user-friendly web applications.
 
-## 🚀 About Me
+## 👨‍💻 About Me
 
-- 🔭 Currently working on ...
-- 🌱 Currently learning ...
-- 💻 Skilled in React, JavaScript, HTML, CSS
-- 📫 Reach me at ...
+- 🌱 Currently learning **Modern Web Development**
+- 💻 Interested in **React & Frontend Development**
+- 🚀 Always learning and improving my development skills
+- 📫 Reach me at **arsalan252009@gmail.com**
 
-## 🛠️ Tech Stack
+## 🚀 My Projects
 
-HTML • CSS • JavaScript • React • Bootstrap • Supabase
+### 🥗 Diet Plan
 
-## 🚀 Featured Projects
+A modern diet planning web application designed to help users
+manage their diet and meal plans.
 
-### 🛒 The Pink Shop
-E-commerce application built with React and Supabase.
+**Tech:** React • JavaScript • Supabase
 
-### 🏥 AS Hospital
-Hospital Management System using React and Supabase.
+### 🏥 Hospital Management System
 
-## 📊 GitHub Stats
+A web-based hospital management system with role-based access
+and different dashboards for hospital staff.
 
-<!-- stats here -->
+**Tech:** React • JavaScript • Supabase
 
-## 🤝 Connect With Me
+## 🛠️ Technologies
 
-LinkedIn | Portfolio | Email
+<p>
+  <img src="https://skillicons.dev/icons?i=html,css,js,react,bootstrap,supabase,git,github" />
+</p>
+
+## 📫 Connect With Me
+
+📧 **Email:** arsalan252009@gmail.com
