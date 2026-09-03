@@ -35,9 +35,9 @@ A modern web application focused on creating and managing personalized diet plan
 
 ---
 
-### 🏥 Hospital Management System
+### 🏥 Stock Management System
 
-A web-based hospital management system designed to manage hospital operations, users, and records through different roles and dashboards.
+A web-based stock management system designed to manage shop stock details.
 
 **Built with:** React • JavaScript • Supabase
 
@@ -45,9 +45,9 @@ A web-based hospital management system designed to manage hospital operations, u
 
 ## 📌 More Projects
 
-* 🛒 **The Pink Shop** — E-commerce web application
-* 📦 **The Pink Shop Stock Management** — Stock management system
-* 🔐 **Readymade Auth System** — Authentication system
+* 🛒 **The Pink Shop Stock Management** — E-commerce stock management web application
+* 📦 **Calculator** — A Simple Calculator
+* 🔐 **Fitness Club / Diet Plan** — Fitness Club web application 
 
 ---
 
